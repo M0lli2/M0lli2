@@ -5,7 +5,7 @@
   <img src="./assets/mori-light.svg" width="100%" alt="MORI · @M0lli2 · 빨간 픽셀 병아리">
 </picture>
 
-<p align="center">Java와 Spring Boot로 백엔드를 공부하는 <strong>모리</strong>입니다.</p>
+<p align="center">Java와 Spring Boot로 백엔드를 공부하고 모바일 앱, 데이터 자동화, 3D 웹을 만드는 <strong>모리</strong>입니다.</p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/stack-dark-still.svg">
@@ -25,6 +25,17 @@
 - **[layered](https://github.com/M0lli2/layered)** · 컨트롤러, 서비스, 저장소로 역할을 나눈 메모 API
 - **[CalenderReport](https://github.com/M0lli2/CalenderReport)** · Spring JDBC와 MySQL을 사용한 일정 관리 API
 - **[Baekjoon](https://github.com/M0lli2/Baekjoon)** · 프로그래머스 MySQL 문제 풀이
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/more-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/more-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/more-dark.svg">
+  <img src="./assets/more-light.svg" width="100%" alt="More Projects · 모바일: Expo, React Native, TypeScript, SQLite. 데이터·자동화: Python, Node.js, JavaScript, Vercel. 3D 웹: Blender, Three.js, WebGL, Vite.">
+</picture>
+
+- **모바일 운동 기록** · 운동 내역 기록·조회, SQLite로 기기 내 저장
+- **데이터 수집·모의투자** · 시장 데이터 수집, 과거 시세 기반 백테스트와 리플레이, 결과 대시보드, 실행 로그·리포트 정리
+- **인터랙티브 3D 웹** · Blender로 만든 3D 환경을 브라우저에 렌더링하고 Open-Meteo 날씨 데이터를 반영
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/activity-dark-still.svg">
