@@ -1,16 +1,36 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/mori-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/mori-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mori-dark.svg">
+  <img src="./assets/mori-light.svg" width="100%" alt="MORI · @M0lli2 · 빨간 픽셀 병아리">
+</picture>
 
-<!--
-**M0lli2/M0lli2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Java와 Spring Boot로 백엔드를 공부하는 <strong>모리</strong>입니다.</p>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/stack-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Tech Stack · Java, Spring Boot, MySQL, Gradle, Git">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/projects-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+  <img src="./assets/projects-light.svg" width="100%" alt="Projects · 공개 프로젝트">
+</picture>
+
+- **[kioskReport](https://github.com/M0lli2/kioskReport)** · 치킨 메뉴에서 피자와 음료까지 확장한 Java 콘솔 키오스크
+- **[layered](https://github.com/M0lli2/layered)** · 컨트롤러, 서비스, 저장소로 역할을 나눈 메모 API
+- **[CalenderReport](https://github.com/M0lli2/CalenderReport)** · Spring JDBC와 MySQL을 사용한 일정 관리 API
+- **[Baekjoon](https://github.com/M0lli2/Baekjoon)** · 프로그래머스 MySQL 문제 풀이
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/activity-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img src="./assets/activity-light.svg" width="100%" alt="Activity · 2025년 2월 16일부터 4월 5일까지 활동일 27일, 공개 기여 80건. 왼쪽은 일별 건수, 오른쪽은 주별 기여 달력입니다.">
+</picture>
+
+[2025년 GitHub 기여 기록](https://github.com/M0lli2?tab=overview&from=2025-01-01&to=2025-12-31) · 2월 16일 ~ 4월 5일 (7주)
