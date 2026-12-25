@@ -65,6 +65,6 @@
   <img src="./assets/activity-light.svg" width="100%" alt="Activity · 2026년 기여 808건, 활동일 31일. 11월 8일~12월 25일 일별 막대와 주별 기여 달력. 익명 비공개 기여 포함.">
 </picture>
 
-[2026년 GitHub 기여 기록](https://github.com/M0lli2?tab=overview&from=2026-01-01&to=2026-12-25) · 808 contributions / 31 active days · 2026.12.25 기준 (공개 및 익명 비공개 기여 포함)
+[최신 기여 기록 · GitHub](https://github.com/M0lli2?tab=overview) · 자동 갱신되는 공식 기여 달력
 
-<sub>[2025년 기록](https://github.com/M0lli2?tab=overview&from=2025-01-01&to=2025-12-31)</sub>
+<sub>위 그래픽은 2026.12.25 15:49 KST 스냅샷 · 808 contributions / 31 active days (공개 및 익명 비공개 기여 포함) · [2026년 기록](https://github.com/M0lli2?tab=overview&from=2026-01-01&to=2026-12-25) · [2025년 기록](https://github.com/M0lli2?tab=overview&from=2025-01-01&to=2025-12-31)</sub>
