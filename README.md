@@ -48,19 +48,23 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/achievements-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/achievements-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/achievements-dark.svg">
-  <img src="./assets/achievements-light.svg" width="100%" alt="Achievements · Pull Shark — 기본 등급, 2026년 11월 24일 획득">
+  <img src="./assets/achievements-light.svg" width="100%" alt="Achievements · Pull Shark Bronze x2, YOLO">
 </picture>
 
-<a href="https://github.com/M0lli2?tab=achievements&achievement=pull-shark"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="76" alt="Pull Shark achievement"></a>
+<a href="https://github.com/M0lli2?tab=achievements&achievement=pull-shark"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="76" alt="Pull Shark Bronze x2"></a> <a href="https://github.com/M0lli2?tab=achievements&achievement=yolo"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="76" alt="YOLO"></a>
 
-**Pull Shark** · PR 병합 업적 · 기본 등급 · 2026.11.24 획득  
+- **Pull Shark ×2** · Bronze · PR 병합 업적
+- **YOLO** · 획득
+
 [공식 Achievement 확인](https://github.com/M0lli2?tab=achievements)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/activity-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img src="./assets/activity-light.svg" width="100%" alt="Activity · 2025년 2월 16일부터 4월 5일까지 활동일 27일, 공개 기여 80건. 왼쪽은 일별 건수, 오른쪽은 주별 기여 달력입니다.">
+  <img src="./assets/activity-light.svg" width="100%" alt="Activity · 2026년 기여 808건, 활동일 31일. 11월 8일~12월 25일 일별 막대와 주별 기여 달력. 익명 비공개 기여 포함.">
 </picture>
 
-[2025년 GitHub 기여 기록](https://github.com/M0lli2?tab=overview&from=2025-01-01&to=2025-12-31) · 2월 16일 ~ 4월 5일 (7주) · [2026년 GitHub 기여 기록](https://github.com/M0lli2?tab=overview&from=2026-01-01&to=2026-12-31)
+[2026년 GitHub 기여 기록](https://github.com/M0lli2?tab=overview&from=2026-01-01&to=2026-12-25) · 808 contributions / 31 active days · 2026.12.25 기준 (공개 및 익명 비공개 기여 포함)
+
+<sub>[2025년 기록](https://github.com/M0lli2?tab=overview&from=2025-01-01&to=2025-12-31)</sub>
